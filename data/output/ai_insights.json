@@ -1,0 +1,20 @@
+{
+    "source_file": "data/sample/ecommerce_kpis.csv",
+    "kpi_summary": {
+        "month": "2026-12",
+        "revenue": "1550000",
+        "orders": "18500",
+        "customers": "10200",
+        "aov": 83.78,
+        "returning_customers": "4100",
+        "revenue_change_pct": 12.318840579710155,
+        "orders_change_pct": 9.467455621301779,
+        "customers_change_pct": 8.51063829787233,
+        "aov_change_pct": 2.5961302963507293,
+        "returning_customers_change_pct": 13.888888888888884,
+        "category_a_change_pct": 14.999999999999991,
+        "category_b_change_pct": 17.333333333333336
+    },
+    "risks": [],
+    "ai_report": "### 1. Executive Summary\n\nDuring the period of December 2026 (`2026-12`), the business generated **$1,550,000** in total revenue, representing a **12.32% increase** in performance. Top-line growth was supported by solid operational metrics, including **18,500 orders** (+9.47%) across **10,200 customers** (+8.51%). Performance was particularly bolstered by strong returning customer participation (+13.89%) and double-digit growth in key product categories.\n\n---\n\n### 2. Key Insights\n\n* **Revenue & Order Expansion:** Total revenue reached $1,550,000 (+12.32%), primarily driven by an increase in transaction volume to 18,500 orders (+9.47%).\n* **Customer Growth & Loyalty:** Total customer count expanded to 10,200 (+8.51%). Growth in returning customers outpaced overall acquisition, rising 13.89% to reach 4,100 returning customers.\n* **Average Order Value (AOV):** AOV saw a modest rise of 2.60%, standing at $83.78.\n* **Category Breakdown:** Both tracked categories delivered strong growth, with Category B increasing by 17.33% and Category A growing by 15.00%.\n\n---\n\n### 3. Risks / Anomalies\n\n* **Identified Risks:** No system-flagged risks or anomalies were recorded in the dataset for this reporting period.\n\n---\n\n### 4. Business Implications\n\n* **Volume-Driven Top-Line Growth:** Revenue gains are currently driven by higher transaction velocity (+9.47% orders) and expanded customer reach (+8.51% customers), rather than significantly higher basket values (+2.60% AOV).\n* **Strong Customer Retention:** The elevated growth in returning customers (+13.89%) indicates healthy customer lifetime value dynamics and repeat purchasing behavior.\n* **Balanced Category Demand:** Category B (+17.33%) and Category A (+15.00%) are both outpacing overall revenue growth (+12.32%), highlighting strong demand across core product offerings.\n\n---\n\n### 5. Recommended Actions\n\n* **Leverage Returning Customer Base:** Continue supporting retention efforts to maintain the positive momentum seen in returning customer growth (+13.89%).\n* **Focus on AOV Expansion:** Explore cross-selling or bundling initiatives to accelerate Average Order Value growth beyond the current +2.60% level ($83.78).\n* **Align Supply Chain with Growth:** Ensure stock availability and marketing support remain aligned with the accelerated growth rates in Category A (+15.00%) and Category B (+17.33%)."
+}
